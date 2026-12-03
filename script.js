@@ -388,9 +388,20 @@ function renderDashboard() {
   const totalScoreEl = document.getElementById("total-score");
   const streakCountEl = document.getElementById("streak-count");
 
-  if (dashboardPetEl) dashboardPetEl.innerHTML = stageInfo.svg;
-  if (streakPetEl) streakPetEl.innerHTML = stageInfo.svg;
-  if (progressPetEl) progressPetEl.innerHTML = stageInfo.svg;
+  const descriptiveAlt = `${stageInfo.label} (Level ${pet.level})`;
+
+  if (dashboardPetEl) {
+    dashboardPetEl.innerHTML = stageInfo.svg;
+    dashboardPetEl.setAttribute("aria-label", descriptiveAlt);
+  }
+  if (streakPetEl) {
+    streakPetEl.innerHTML = stageInfo.svg;
+    streakPetEl.setAttribute("aria-label", descriptiveAlt);
+  }
+  if (progressPetEl) {
+    progressPetEl.innerHTML = stageInfo.svg;
+    progressPetEl.setAttribute("aria-label", descriptiveAlt);
+  }
   if (stageLabelEl) stageLabelEl.textContent = stageInfo.label;
   if (progressStageTextEl) progressStageTextEl.textContent = stageInfo.label;
   if (petNameEl) petNameEl.textContent = stageInfo.name;
