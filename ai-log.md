@@ -156,3 +156,4 @@ What I changed or rejected, and why: I kept my existing styles.css because VS Co
 How I tested it: AC3.2 passed (inspected #dashboard-pet in browser DevTools to confirm aria-label updates when switching pets or leveling up). AC1.1 and AC1.2 passed after verifying the mobile layout and pushing the final update to GitHub Pages.
 
 What I learned: Inline SVG elements inside <div role="img"> cannot use standard alt attributes, so setAttribute("aria-label", ...) is needed to give screen readers descriptive alt text.
+
