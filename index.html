@@ -17,6 +17,7 @@
       <button type="button" class="nav-btn" data-view="progress-view">Progress</button>
       <button type="button" class="nav-btn active" data-view="dashboard-view">Dashboard</button>
       <button type="button" class="nav-btn" data-view="streak-view">Quiz Streak</button>
+      <button type="button" class="nav-btn" data-view="history-view">History</button>
     </nav>
   </header>
 
@@ -58,12 +59,13 @@
       <div id="quiz-setup-panel" class="quiz-setup-panel hidden">
         <div class="setup-group">
           <p class="setup-heading">1. Choose Subject</p>
-          <div class="subject-pills" role="group" aria-label="Quiz Subject">
-            <button type="button" class="subject-pill active" data-subject="all">All Subjects (50)</button>
-            <button type="button" class="subject-pill" data-subject="Math">Math (17)</button>
-            <button type="button" class="subject-pill" data-subject="English">English (17)</button>
-            <button type="button" class="subject-pill" data-subject="Programming">Programming (8)</button>
-            <button type="button" class="subject-pill" data-subject="Business Management">Business Mgmt (8)</button>
+         <div class="subject-pills" role="group" aria-label="Quiz Subject">
+            <button type="button" class="subject-pill active" data-subject="all">All Subjects (100)</button>
+            <button type="button" class="subject-pill" data-subject="Logic">Logic (20)</button>
+            <button type="button" class="subject-pill" data-subject="Math">Math (25)</button>
+            <button type="button" class="subject-pill" data-subject="English">English (25)</button>
+            <button type="button" class="subject-pill" data-subject="Programming">Programming (15)</button>
+            <button type="button" class="subject-pill" data-subject="Business Management">Business Mgmt (15)</button>
           </div>
         </div>
 
@@ -148,6 +150,15 @@
           </div>
         </div>
       </div>
+    </section>
+
+    <!-- Quiz History View -->
+    <section id="history-view" class="view progress-card hidden">
+      <div class="history-header">
+        <h2>Quiz History</h2>
+        <p class="stage-subtext">Review your past quizzes, answers, and explanations.</p>
+      </div>
+      <div id="history-list" class="history-list"></div>
     </section>
   </main>
 

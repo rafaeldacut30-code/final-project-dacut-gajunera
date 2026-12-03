@@ -1061,3 +1061,228 @@ body {
     border-radius: 24px;
   }
 }
+
+/* Quiz History View */
+.history-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.15rem;
+  text-align: left;
+}
+
+.history-title-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.history-pet-badge {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #e0f2fe, #fef9c3);
+  border: 2px solid #93c5fd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  padding: 4px;
+}
+
+.history-pet-badge svg {
+  width: 100%;
+  height: 100%;
+}
+
+.clear-history-btn {
+  background: #fee2e2;
+  color: #b91c1c;
+  border: 2px solid #fca5a5;
+  border-radius: 999px;
+  padding: 0.35rem 0.85rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.clear-history-btn:hover {
+  background: #fecaca;
+  transform: translateY(-1px);
+}
+
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  text-align: left;
+}
+
+.empty-history {
+  text-align: center;
+  color: #475569;
+  font-weight: 600;
+  padding: 2rem 1.25rem;
+  background: linear-gradient(135deg, #f0f9ff, #fefce8);
+  border-radius: 18px;
+  border: 2px dashed #93c5fd;
+}
+
+.history-session-card {
+  background: #ffffff;
+  border: 2px solid #cbd5e1;
+  border-radius: 18px;
+  box-shadow: 0 4px 0 #e2e8f0;
+  overflow: hidden;
+  transition: border-color 0.2s ease, transform 0.15s ease;
+}
+
+.history-session-card[open] {
+  border-color: #3b82f6;
+  box-shadow: 0 4px 0 #bfdbfe;
+}
+
+.history-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.85rem 1rem;
+  cursor: pointer;
+  list-style: none;
+  background: linear-gradient(135deg, #eff6ff, #f8fafc);
+}
+
+.history-summary::-webkit-details-marker {
+  display: none;
+}
+
+.history-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.history-subject-pill {
+  display: inline-block;
+  width: fit-content;
+  background: #dbeafe;
+  color: #1d4ed8;
+  font-weight: 800;
+  font-size: 0.85rem;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+}
+
+.history-date {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #64748b;
+  padding-left: 0.2rem;
+}
+
+.history-right-group {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-shrink: 0;
+}
+
+.history-score-pill {
+  background: linear-gradient(135deg, #dcfce7, #bbf7d0);
+  color: #15803d;
+  border: 2px solid #4ade80;
+  border-radius: 999px;
+  padding: 0.3rem 0.75rem;
+  font-size: 0.85rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.history-chevron {
+  font-size: 0.75rem;
+  color: #3b82f6;
+  transition: transform 0.2s ease;
+}
+
+.history-session-card[open] .history-chevron {
+  transform: rotate(180deg);
+}
+
+.history-details-body {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  border-top: 2px dashed #dbeafe;
+  background: #ffffff;
+}
+
+.history-qa-item {
+  padding: 0.85rem 1rem;
+  border-radius: 14px;
+  border: 2px solid #e2e8f0;
+  border-left-width: 6px;
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+
+.history-qa-item.qa-correct {
+  border-color: #bbf7d0;
+  border-left-color: #22c55e;
+  background: #f0fdf4;
+}
+
+.history-qa-item.qa-wrong {
+  border-color: #fecaca;
+  border-left-color: #ef4444;
+  background: #fef2f2;
+}
+
+.qa-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.35rem;
+}
+
+.qa-number {
+  font-weight: 800;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #475569;
+}
+
+.qa-status-pill {
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.8);
+}
+
+.qa-question {
+  margin: 0 0 0.4rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.qa-choice,
+.qa-correct-ans {
+  margin: 0.2rem 0;
+}
+
+.qa-correct-ans {
+  color: #15803d;
+}
+
+.qa-explanation {
+  margin: 0.5rem 0 0;
+  padding-top: 0.45rem;
+  border-top: 1px dashed rgba(100, 116, 139, 0.25);
+  font-size: 0.84rem;
+  color: #334155;
+}
