@@ -139,7 +139,20 @@ User Story 5 (Pet Growth): As a student, I want to see my virtual pet grow or le
 - **What AI provided:** Added `<img id="pet-image">` and `#pet-stage-label` in `index.html`, idle breathing animation in `styles.css`, and `petStages`, `calculatePetLevel()`, `saveQuizProgress()`, and `renderDashboard()` in `script.js`.
 - **What I verified/changed:** Tested completing quizzes on `app.html`, confirmed EXP and streak persist in `localStorage`, and verified `index.html` automatically updates the pet image, `alt` text, and level from Pawmi (Level 1) to Pawmo (Level 2) and Pawmot (Level 3).
 
-## Final Update: UI Polish, Guest Mode & GitHub Pages Sync
+### Final Update: UI Polish, Guest Mode & GitHub Pages Sync
 * **Goal:** Simplify the user flow to guest-only access, center the top navigation bar, restore the full-screen habitat backgrounds, and sync the final code to GitHub Pages.
 * **AI Guidance Used:** Used Gemini as a pair programmer to remove login/logout controls from `index.html`, `app.html`, and `script.js`, fix CSS grid centering and full-viewport backgrounds in `styles.css`, and resolve a nested Git folder issue in `Final Project-Elective 1`.
 * **What I Tested & Verified:** Checked that all three pets (**PomoPup**, **EmberKit**, **VoltKit**), their evolution stages, and quiz scores still save in `localStorage` across refreshes, and confirmed the live GitHub Pages site renders properly.
+
+### Additional Changes: Dec 3, 2026
+User story: US3: Dynamic Pet Progression (and US1: Quiz Navigation documentation sync)
+
+What I asked: "Review styles.css and script.js against my User Stories and Acceptance Criteria, and help me fix any missing accessibility details before final submission."
+
+What the AI suggested: Checking line 1 of styles.css in VS Code to confirm the * { reset rule wasn't broken, adding a dynamic aria-label string (${stageInfo.label} (Level ${pet.level})) inside renderDashboard() in script.js, and updating AC1.2 in my written docs from quiz.html to app.html.
+
+What I changed or rejected, and why: I kept my existing styles.css because VS Code showed * { was already fine, added setAttribute("aria-label", descriptiveAlt) for #dashboard-pet, #streak-pet, and #progress-pet in script.js so screen readers can announce my pet's current stage and level, and updated my AC document to say app.html.
+
+How I tested it: AC3.2 passed (inspected #dashboard-pet in browser DevTools to confirm aria-label updates when switching pets or leveling up). AC1.1 and AC1.2 passed after verifying the mobile layout and pushing the final update to GitHub Pages.
+
+What I learned: Inline SVG elements inside <div role="img"> cannot use standard alt attributes, so setAttribute("aria-label", ...) is needed to give screen readers descriptive alt text.
