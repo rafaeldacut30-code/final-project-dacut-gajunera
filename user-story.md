@@ -21,10 +21,9 @@ US1: Quiz Navigation
  As a student, I want to easily find and click a button to start a quiz from the dashboard, so that I can begin practicing right away.
 
  Feature: Quiz Page
-US2:
+US2: Immediate Quiz Feedback
 As a student, I want to answer multiple-choice academic questions and get immediate feedback, so that I can test my knowledge and learn from my mistakes.
-Feature: Virtual Pet Streak & Progress
 
  Feature: Virtual Pet Streak & Progress
-US3:
+US3: Dynamic Pet Progression
 As a student, I want my virtual pet's level and display image to automatically update when my study streak increases, so that my current progress is accurately reflected on the dashboard.
